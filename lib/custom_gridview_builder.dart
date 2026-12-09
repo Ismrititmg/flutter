@@ -10,7 +10,6 @@ class CustomGridviewBuilder extends StatelessWidget {
   Widget build(BuildContext context) {
     return GridView.builder(
       gridDelegate: 
-     
         SliverGridDelegateWithMaxCrossAxisExtent(maxCrossAxisExtent: 200,
         mainAxisSpacing: 10,
         crossAxisSpacing: 10,
