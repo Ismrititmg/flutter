@@ -140,11 +140,13 @@ class WidgetFundamental extends StatelessWidget {
       ),
      
       floatingActionButton: FloatingActionButton(onPressed: () {
-        Navigator.of(createElement()).push(
-          MaterialPageRoute(
+        //routing to next page
+        Navigator.of((context)).push(
+          CupertinoPageRoute(
             builder: (ctx){
             return Day2DartLabscreen();
       },
+          
           ),
         );
       },
@@ -178,7 +180,8 @@ class Myimage extends StatelessWidget {
            Icons.image_not_supported,
            size: 100,
            color: Colors.red,
-         ),),
+         ),
+         ),
        );
      },
      fit: BoxFit.cover,
