@@ -1,5 +1,5 @@
 
-//named paramete, default, required parameter
+//named parameter, default, required parameter
 import 'package:counter_app/widget.dart/custom_appbar.dart';
 import 'package:material_ui/material_ui.dart';
 

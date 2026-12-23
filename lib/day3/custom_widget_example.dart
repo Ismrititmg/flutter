@@ -15,7 +15,38 @@ class CustomWidgetExample extends StatelessWidget {
           style: TextStyle(color: Colors.white),
         ),
       ),
-      body: Text("day 3"),
+      body: Column(
+        children: [
+          //expanded example
+          Row(
+            children: [
+              Icon(Icons.assessment_rounded,),
+              Expanded(child: 
+              Text(
+                "Expanded widget",
+                textAlign: TextAlign.center,
+              )
+              ),
+              Icon(Icons.airport_shuttle),
+            ],
+          ),
+          //Expanded: flex property
+          Row(
+            children: [
+              Flexible(flex: 3, child: Container(color: Colors.red,
+              height: 80,)),
+              Expanded(child: Container(color: Colors.yellow, height: 80,)),
+            ],
+          ),
+          //spacer
+          Row(children: [
+            Text("Number: "),
+            const Spacer(),
+            Text("22154543"),
+          ],
+          )
+        ],
+      ),
       floatingActionButton: FloatingActionButton(
         onPressed: () {
           Navigator.of(context).push(
